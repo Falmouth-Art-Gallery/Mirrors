@@ -1,0 +1,15 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+canvas {
+    display: block;
+    filter: saturate(1.6);
+    margin-left: -40px;
+    margin-top: 10px;
+    /*
+  zoom: 200%;
+*/
+}
