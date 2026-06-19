@@ -31,7 +31,7 @@ When your expressions and form are simplified, do you recognise yourself?
 
 - https://chatgpt.com/share/6a354ca1-80a4-83ed-a2de-1f582030cfe3
 - https://claude.ai/share/973e0b2c-7644-4051-8f0b-ba9795c35f32
-- https://claude.ai/share/973e0b2c-7644-4051-8f0b-ba9795c35f32
+- https://claude.ai/share/a91c4abb-1128-479b-8a22-4ec23d96a14c
 
 ### Credits
 
